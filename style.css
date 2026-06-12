@@ -1,0 +1,134 @@
+body*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Great Vibes,cursive;
+}
+
+body{
+    background:#f0e7cd;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background: linear-gradient(135deg,#b98c51,#d9b382);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    border:5px solid rgb(12, 0, 0);
+    margin-bottom:10px;
+    animation:float 3s ease-in-out infinite;
+}
+
+nav{
+    background:#333;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#c9a476;
+}
+
+section{
+    background:white;
+    margin:20px auto;
+    padding:20px;
+    width:90%;
+    max-width:900px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+    margin-bottom:10px;
+    color:#0a0600;
+    border-left:5px solid #b98c51;
+    padding-left:10px;
+}
+
+.skills span{
+    display:inline-block;
+    background:#eee;
+    padding:8px 12px;
+    margin:5px;
+    border-radius:20px;
+}
+
+.project{
+    background:#f9f9f9;
+    padding:12px;
+    margin-top:10px;
+    border-left:4px solid #b99851;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+    border:1px solid #ddd;
+}
+
+th{
+    background:#b98c51;
+    color:white;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+    margin-bottom:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#b98c51;
+    color:white;
+    border:none;
+    padding:10px;
+    width:100%;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#333;
+    color:white;
+    margin-top:20px;
+}
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
